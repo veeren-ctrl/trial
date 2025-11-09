@@ -1,0 +1,585 @@
+import React, { useState } from 'react';
+import { Mail, Phone, MapPin, Download, ChevronDown, Briefcase, Award, Users, Leaf, Gift, Package, Handshake, TrendingUp } from 'lucide-react';
+
+const Portfolio = () => {
+  const [activeSection, setActiveSection] = useState('home');
+
+  const occasions = ['Diwali', 'Dussehra', 'Sankranti', 'Holi', 'Womens Day', 'Environment Day', 
+    'Annual Day', 'Corporate Events', 'Seminars', 'Get-togethers', 'Birthdays'];
+
+  const clients = ['Endress + Hauser', 'Canpack', 'MAN Diesel', 'Marathwada Auto', 'Endurance', 
+    'Greaves Cotton', 'State Bank of India', 'Deogiri Bank', 'Hindustan Petroleum', 'ICAI', 
+    'Cogeme Precision', 'And many more...'];
+
+  return (
+    <div className="min-h-screen bg-gray-900 text-white">
+      {/* Navigation */}
+      <nav className="fixed top-0 w-full bg-gray-900 bg-opacity-95 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="flex justify-between items-center h-20">
+            <div className="flex items-center">
+              <span className="text-2xl font-bold">
+                Virendra <span className="text-yellow-500">Randive</span>
+              </span>
+            </div>
+            <div className="hidden md:flex space-x-8 items-center">
+              <button onClick={() => setActiveSection('home')} className="text-gray-300 hover:text-yellow-500 transition-colors">About</button>
+              <button onClick={() => setActiveSection('experience')} className="text-gray-300 hover:text-yellow-500 transition-colors">Experience</button>
+              <button onClick={() => setActiveSection('services')} className="text-gray-300 hover:text-yellow-500 transition-colors">Services</button>
+              <button onClick={() => setActiveSection('gifting')} className="text-gray-300 hover:text-yellow-500 transition-colors">Gifting Portfolio</button>
+              <button onClick={() => setActiveSection('skills')} className="text-gray-300 hover:text-yellow-500 transition-colors">Skills</button>
+              <button onClick={() => setActiveSection('contact')} className="bg-yellow-500 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-all transform hover:scale-105">
+                Contact Me
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      {activeSection === 'home' && (
+        <section className="relative min-h-screen flex items-center pt-20 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 py-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <div className="inline-block border-2 border-yellow-500 rounded-full px-6 py-2">
+                <span className="text-yellow-500 font-semibold tracking-wider text-sm">PROFESSIONAL PORTFOLIO</span>
+              </div>
+              <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
+                Virendra <span className="text-yellow-500">Randive</span>
+              </h1>
+              <div className="space-y-2">
+                <p className="text-2xl text-gray-300">Distribution Specialist</p>
+                <p className="text-2xl text-gray-300">Investment Advisor</p>
+                <p className="text-2xl text-gray-300">Entrepreneur</p>
+              </div>
+              <p className="text-xl text-gray-400 leading-relaxed">
+                Over 10 years of expertise in distribution, investment advisory, and business management across multiple sectors. 
+                Specialized in corporate and customized gifting solutions.
+              </p>
+              <div className="flex flex-wrap gap-4 pt-4">
+                <button className="bg-yellow-500 text-gray-900 px-8 py-4 rounded-full font-semibold hover:bg-yellow-400 transition-all transform hover:scale-105 flex items-center gap-2 shadow-lg">
+                  <Download className="h-5 w-5" />
+                  Download Resume
+                </button>
+                <button onClick={() => setActiveSection('experience')} className="border-2 border-yellow-500 text-yellow-500 px-8 py-4 rounded-full font-semibold hover:bg-yellow-500 hover:text-gray-900 transition-all">
+                  Learn More
+                </button>
+              </div>
+            </div>
+            <div className="flex justify-center lg:justify-end">
+              <div className="relative">
+                <div className="w-80 h-80 rounded-full border-4 border-yellow-500 flex items-center justify-center bg-gray-800 shadow-2xl">
+                  <div className="text-center">
+                    <div className="text-8xl font-bold text-yellow-500 mb-4">VR</div>
+                    <p className="text-gray-400 font-semibold">Professional Photo</p>
+                    <p className="text-sm text-gray-500 mt-2">Upload your image here</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <ChevronDown className="h-8 w-8 text-yellow-500" />
+          </div>
+        </section>
+      )}
+
+      {/* About/Stats Section */}
+      {activeSection === 'home' && (
+        <section className="py-20 px-6 lg:px-8 bg-gray-800">
+          <div className="max-w-6xl mx-auto">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+              <div>
+                <h3 className="text-3xl font-bold text-yellow-500 mb-6">Professional Summary</h3>
+                <p className="text-gray-300 leading-relaxed text-lg mb-6">
+                  I have a strong background spanning distribution, investment advisory, and entrepreneurship. 
+                  With over 10 years of experience, I understand local market trends, corporate dynamics, and 
+                  effective people management.
+                </p>
+                <p className="text-gray-300 leading-relaxed text-lg">
+                  My journey includes founding and managing multiple successful ventures including Laxmi Jute House, 
+                  specializing in eco-friendly corporate and customized gifting solutions, and Anita Distributors, 
+                  focusing on FMCG distribution across Aurangabad.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-3xl font-bold text-yellow-500 mb-6">Education & Certifications</h3>
+                <div className="space-y-4">
+                  <div className="bg-gray-900 p-6 rounded-lg border-l-4 border-yellow-500">
+                    <h4 className="text-xl font-semibold mb-2">BBA & MBA</h4>
+                    <p className="text-gray-400">IIPM Pune | 2008 - 2013</p>
+                  </div>
+                  <div className="bg-gray-900 p-6 rounded-lg border-l-4 border-yellow-500">
+                    <h4 className="text-xl font-semibold mb-2">Certifications</h4>
+                    <ul className="text-gray-400 space-y-1">
+                      <li>• Aditya Birla Insurance Agent</li>
+                      <li>• Ebix World Money Authorized Agent</li>
+                      <li>• Tattva Investments Associate</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Stats */}
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+              <div className="bg-gray-900 p-8 rounded-lg text-center border-2 border-yellow-500 hover:transform hover:scale-105 transition-all">
+                <div className="text-5xl font-bold text-yellow-500 mb-2">10+</div>
+                <div className="text-gray-400 font-medium">Years Experience</div>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg text-center border-2 border-yellow-500 hover:transform hover:scale-105 transition-all">
+                <div className="text-5xl font-bold text-yellow-500 mb-2">8</div>
+                <div className="text-gray-400 font-medium">Years in Gifting</div>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg text-center border-2 border-yellow-500 hover:transform hover:scale-105 transition-all">
+                <div className="text-5xl font-bold text-yellow-500 mb-2">100%</div>
+                <div className="text-gray-400 font-medium">Customizable</div>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg text-center border-2 border-yellow-500 hover:transform hover:scale-105 transition-all">
+                <div className="text-5xl font-bold text-yellow-500 mb-2">Pan</div>
+                <div className="text-gray-400 font-medium">India Service</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Experience Section */}
+      {activeSection === 'experience' && (
+        <section className="py-20 px-6 lg:px-8 min-h-screen flex items-center">
+          <div className="max-w-6xl mx-auto w-full">
+            <h2 className="text-4xl lg:text-6xl font-bold mb-4 text-center">
+              Professional <span className="text-yellow-500">Experience</span>
+            </h2>
+            <div className="w-24 h-1 bg-yellow-500 mx-auto mb-16"></div>
+
+            <div className="space-y-8">
+              <div className="bg-gray-800 rounded-lg p-8 border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 className="text-3xl font-bold text-yellow-500 mb-2">Laxmi Jute House</h3>
+                    <p className="text-xl text-gray-400">Proprietor & Founder</p>
+                  </div>
+                  <span className="text-gray-400 text-lg mt-2 md:mt-0">2018 - Present</span>
+                </div>
+                <p className="text-gray-300 mb-6 text-lg">
+                  Premier corporate and customized gifting specialist offering eco-friendly jute products and 
+                  bespoke solutions tailored to your brand.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">8 years servicing pan-India clients</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Specialized in corporate & customized gifting</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Custom logo printing & brand integration</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Clients: Endress + Hauser, Canpack, SBI</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-gray-800 rounded-lg p-8 border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 className="text-3xl font-bold text-yellow-500 mb-2">Anita Distributors</h3>
+                    <p className="text-xl text-gray-400">Proprietor & Founder</p>
+                  </div>
+                  <span className="text-gray-400 text-lg mt-2 md:mt-0">2013 - Present</span>
+                </div>
+                <p className="text-gray-300 mb-6 text-lg">
+                  Distribution of authorized FMCG products to corporates and commercial establishments.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Bisleri, Haldiram, RC Cola distribution</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Corporate and retail distribution network</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Established market presence in Aurangabad</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Serving commercial shops and corporates</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-gray-800 rounded-lg p-8 border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
+                  <div>
+                    <h3 className="text-3xl font-bold text-yellow-500 mb-2">Insurance & Investment Services</h3>
+                    <p className="text-xl text-gray-400">Certified Agent & Advisor</p>
+                  </div>
+                  <span className="text-gray-400 text-lg mt-2 md:mt-0">2018 - Present</span>
+                </div>
+                <p className="text-gray-300 mb-6 text-lg">
+                  Providing comprehensive insurance and investment advisory services.
+                </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Aditya Birla Insurance Agent</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Portfolio management & wealth creation</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Authorized Ebix World Money agent</span>
+                  </div>
+                  <div className="flex items-start">
+                    <span className="text-yellow-500 mr-3 text-xl">✓</span>
+                    <span className="text-gray-300">Forex services for individuals & corporates</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Services Section */}
+      {activeSection === 'services' && (
+        <section className="py-20 px-6 lg:px-8 bg-gray-800 min-h-screen flex items-center">
+          <div className="max-w-6xl mx-auto w-full">
+            <h2 className="text-4xl lg:text-6xl font-bold mb-4 text-center">
+              Our <span className="text-yellow-500">Services</span>
+            </h2>
+            <div className="w-24 h-1 bg-yellow-500 mx-auto mb-16"></div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="bg-gray-900 p-8 rounded-lg hover:border-2 hover:border-yellow-500 transition-all transform hover:scale-105">
+                <Gift className="h-12 w-12 text-yellow-500 mb-4" />
+                <h3 className="text-2xl font-bold mb-3">Corporate Gifting</h3>
+                <p className="text-gray-400">Customized corporate gifts for all occasions with logo printing and brand integration.</p>
+              </div>
+
+              <div className="bg-gray-900 p-8 rounded-lg hover:border-2 hover:border-yellow-500 transition-all transform hover:scale-105">
+                <Leaf className="h-12 w-12 text-yellow-500 mb-4" />
+                <h3 className="text-2xl font-bold mb-3">Eco-Friendly Products</h3>
+                <p className="text-gray-400">Sustainable jute bags, planters, and accessories for environmentally conscious brands.</p>
+              </div>
+
+              <div className="bg-gray-900 p-8 rounded-lg hover:border-2 hover:border-yellow-500 transition-all transform hover:scale-105">
+                <Package className="h-12 w-12 text-yellow-500 mb-4" />
+                <h3 className="text-2xl font-bold mb-3">FMCG Distribution</h3>
+                <p className="text-gray-400">Authorized distribution of leading FMCG brands to corporates and retailers.</p>
+              </div>
+
+              <div className="bg-gray-900 p-8 rounded-lg hover:border-2 hover:border-yellow-500 transition-all transform hover:scale-105">
+                <TrendingUp className="h-12 w-12 text-yellow-500 mb-4" />
+                <h3 className="text-2xl font-bold mb-3">Investment Advisory</h3>
+                <p className="text-gray-400">Portfolio management, wealth creation, and comprehensive investment solutions.</p>
+              </div>
+
+              <div className="bg-gray-900 p-8 rounded-lg hover:border-2 hover:border-yellow-500 transition-all transform hover:scale-105">
+                <Briefcase className="h-12 w-12 text-yellow-500 mb-4" />
+                <h3 className="text-2xl font-bold mb-3">Office Supplies</h3>
+                <p className="text-gray-400">Complete range of stationery, BOPP tape, and office peripherals.</p>
+              </div>
+
+              <div className="bg-gray-900 p-8 rounded-lg hover:border-2 hover:border-yellow-500 transition-all transform hover:scale-105">
+                <Handshake className="h-12 w-12 text-yellow-500 mb-4" />
+                <h3 className="text-2xl font-bold mb-3">Travel Services</h3>
+                <p className="text-gray-400">Air ticketing, Forex exchange, and car rental services.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Gifting Portfolio Section */}
+      {activeSection === 'gifting' && (
+        <section className="py-20 px-6 lg:px-8 min-h-screen flex items-center">
+          <div className="max-w-6xl mx-auto w-full">
+            <h2 className="text-4xl lg:text-6xl font-bold mb-4 text-center">
+              Gifting <span className="text-yellow-500">Portfolio</span>
+            </h2>
+            <div className="w-24 h-1 bg-yellow-500 mx-auto mb-16"></div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+              <div className="bg-gray-800 p-8 rounded-lg border-l-4 border-yellow-500">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-6">Jute Products</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Grocery Totes & Shopping Bags
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Chic Handbags & Sling Bags
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Laptop Bags & Carriers
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Beach Bags & Carryalls
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Jute Planters & Potli Bags
+                  </li>
+                </ul>
+              </div>
+
+              <div className="bg-gray-800 p-8 rounded-lg border-l-4 border-yellow-500">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-6">Corporate Gifts</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Customized Coffee Mugs
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Water Bottles & Tiffin Sets
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Monogram Pen Sets & Diaries
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Office Gift Sets
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Hugo Boss & Cerutti Items
+                  </li>
+                </ul>
+              </div>
+
+              <div className="bg-gray-800 p-8 rounded-lg border-l-4 border-yellow-500">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-6">Festival Gifts</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Diwali Gift Boxes
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Dry Fruit & Sweet Boxes
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Himroo Shawls & Bedsheets
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Bidri Art Gift Articles
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Kitchen Appliances & Silver Coins
+                  </li>
+                </ul>
+              </div>
+
+              <div className="bg-gray-800 p-8 rounded-lg border-l-4 border-yellow-500">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-6">Office Supplies</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Complete Stationery Range
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    BOPP Tape
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    New Year Diaries & Journals
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    File Folders & Document Holders
+                  </li>
+                  <li className="flex items-center text-gray-300 text-lg">
+                    <span className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></span>
+                    Writing Instruments
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="bg-gradient-to-r from-yellow-500 to-yellow-600 p-8 rounded-lg shadow-2xl">
+              <h3 className="text-3xl font-bold text-gray-900 mb-8 text-center">Trusted by Leading Organizations</h3>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                {clients.map((client, idx) => (
+                  <div key={idx} className="bg-white text-gray-900 p-4 rounded-lg text-center font-semibold text-sm hover:shadow-lg transition-all">
+                    {client}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Skills Section */}
+      {activeSection === 'skills' && (
+        <section className="py-20 px-6 lg:px-8 bg-gray-800 min-h-screen flex items-center">
+          <div className="max-w-6xl mx-auto w-full">
+            <h2 className="text-4xl lg:text-6xl font-bold mb-4 text-center">
+              Professional <span className="text-yellow-500">Skills</span>
+            </h2>
+            <div className="w-24 h-1 bg-yellow-500 mx-auto mb-16"></div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="bg-gray-900 p-8 rounded-lg border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-4">Problem-Solving</h3>
+                <p className="text-gray-400 text-lg">Strategic problem-solving approach to complex business challenges.</p>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-4">Adaptability</h3>
+                <p className="text-gray-400 text-lg">Quick adaptation to market trends and changing business environments.</p>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-4">Market Knowledge</h3>
+                <p className="text-gray-400 text-lg">Deep understanding of local market trends and corporate requirements.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Contact Section */}
+      {activeSection === 'contact' && (
+        <section className="py-20 px-6 lg:px-8 min-h-screen flex items-center">
+          <div className="max-w-4xl mx-auto w-full">
+            <h2 className="text-4xl lg:text-6xl font-bold mb-4 text-center">
+              Get In <span className="text-yellow-500">Touch</span>
+            </h2>
+            <div className="w-24 h-1 bg-yellow-500 mx-auto mb-16"></div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div className="bg-gray-800 p-8 rounded-lg border-l-4 border-yellow-500">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-6">Contact Information</h3>
+                <div className="space-y-6">
+                  <div className="flex items-start">
+                    <Phone className="h-6 w-6 text-yellow-500 mr-4 mt-1" />
+                    <div>
+                      <p className="font-semibold text-lg mb-1">Phone</p>
+                      <p className="text-gray-400">+91 9823394592</p>
+                      <p className="text-gray-400">+91 9765402292</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start">
+                    <Mail className="h-6 w-6 text-yellow-500 mr-4 mt-1" />
+                    <div>
+                      <p className="font-semibold text-lg mb-1">Email</p>
+                      <p className="text-gray-400">virendra.randive1121@gmail.com</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start">
+                    <MapPin className="h-6 w-6 text-yellow-500 mr-4 mt-1" />
+                    <div>
+                      <p className="font-semibold text-lg mb-1">Address</p>
+                      <p className="text-gray-400">1121, Jay-Prabha, 1st Floor</p>
+                      <p className="text-gray-400">Sai Nagar, N-6, CIDCO</p>
+                      <p className="text-gray-400">Aurangabad 431 003</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-br from-yellow-500 to-yellow-600 p-8 rounded-lg shadow-2xl">
+                <h3 className="text-2xl font-bold text-gray-900 mb-6">Why Choose Us?</h3>
+                <ul className="space-y-3">
+                  <li className="flex items-start">
+                    <span className="text-gray-900 mr-2 text-xl">✓</span>
+                    <span className="text-gray-900 font-medium">Competitive market rates</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-gray-900 mr-2 text-xl">✓</span>
+                    <span className="text-gray-900 font-medium">Complete customization options</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-gray-900 mr-2 text-xl">✓</span>
+                    <span className="text-gray-900 font-medium">Quick and reliable service</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-gray-900 mr-2 text-xl">✓</span>
+                    <span className="text-gray-900 font-medium">Timely pan-India delivery</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-gray-900 mr-2 text-xl">✓</span>
+                    <span className="text-gray-900 font-medium">Eco-friendly sustainable products</span>
+                  </li>
+                  <li className="flex items-start">
+                    <span className="text-gray-900 mr-2 text-xl">✓</span>
+                    <span className="text-gray-900 font-medium">10+ years of industry experience</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div className="mt-12 bg-gray-800 p-8 rounded-lg border-l-4 border-yellow-500">
+              <h3 className="text-2xl font-bold text-yellow-500 mb-6 text-center">Perfect for Every Occasion</h3>
+              <div className="flex flex-wrap justify-center gap-3">
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Diwali</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Dussehra</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Sankranti</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Holi</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Womens Day</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Environment Day</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Annual Day</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Corporate Events</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Seminars</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Get-togethers</span>
+                <span className="bg-yellow-500 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold hover:bg-yellow-400 transition-colors">Birthdays</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Footer */}
+      <footer className="bg-black text-white py-8 border-t border-gray-800">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+          <div className="flex items-center justify-center mb-4">
+            <Leaf className="h-6 w-6 text-yellow-500 mr-2" />
+            <span className="text-xl font-bold">
+              Laxmi Jute House <span className="text-yellow-500">& Associates</span>
+            </span>
+          </div>
+          <p className="text-gray-400 mb-4">
+            Where Style Meets Sustainability | Your Trusted Corporate Gifting Partner
+          </p>
+          <p className="text-gray-500 text-sm">
+            © 2024 Virendra Randive. All rights reserved.
+          </p>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default Portfolio;-2xl font-bold text-yellow-500 mb-4">Communication</h3>
+                <p className="text-gray-400 text-lg">Excellent verbal and written communication skills for client relations and negotiations.</p>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-4">Leadership</h3>
+                <p className="text-gray-400 text-lg">Proven leadership in managing multiple business ventures and teams effectively.</p>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <h3 className="text-2xl font-bold text-yellow-500 mb-4">Teamwork</h3>
+                <p className="text-gray-400 text-lg">Strong collaboration skills working with diverse teams and stakeholders.</p>
+              </div>
+              <div className="bg-gray-900 p-8 rounded-lg border-l-4 border-yellow-500 hover:shadow-2xl transition-all">
+                <h3 className="text
